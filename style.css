@@ -1,0 +1,110 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  background-color: rgb(124, 225, 237);
+  color: #333333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #555555;
+}
+
+/* Section Styling */
+section {
+  background: #ffffff;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+section h2 {
+  font-size: 1.8rem;
+  color: #1a5276;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #1a5276;
+  padding-bottom: 5px;
+}
+
+section p, section ul, section ol {
+  font-size: 1rem;
+  color: #444444;
+}
+
+/* Lists */
+ul, ol {
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Links */
+a {
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #023e8a;
+  text-decoration: underline;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-top: 30px;
+}
+
+footer p {
+  color: #555555;
+  margin: 8px 0;
+}
+
+footer img {
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+footer img:hover {
+  transform: scale(1.1);
+}
